@@ -1,0 +1,1010 @@
+[
+  {
+    "env": "assumption",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/02_resolution_transfer.tex",
+    "start": 55,
+    "end": 63,
+    "labels": [
+      "thm:microscopic",
+      "eq:microscopic-tv"
+    ],
+    "caption": "Full same-grid signed comparison",
+    "refs": [
+      "eq:arithmetic-normalization",
+      "eq:budget"
+    ],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 8,
+    "number": "Input 2.1",
+    "sha256": "d1796acc102bd10356487e039a9a6a3361a230a2f4f60bf4fadfdd98dcd66f4f"
+  },
+  {
+    "env": "corollary",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/02_resolution_transfer.tex",
+    "start": 67,
+    "end": 79,
+    "labels": [
+      "cor:universal-readout",
+      "eq:universal-readout"
+    ],
+    "caption": "Every measurable readout of the retained field",
+    "refs": [
+      "thm:microscopic"
+    ],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 8,
+    "number": "Corollary 2.2",
+    "sha256": "58585d09adb0d4a2b01b8af6b3d405ccd5aa4fd7e7f575c37da423d315941a68"
+  },
+  {
+    "env": "theorem",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/02_resolution_transfer.tex",
+    "start": 122,
+    "end": 131,
+    "labels": [
+      "thm:shell",
+      "eq:shell-tv"
+    ],
+    "caption": "The complete signed shell comparison",
+    "refs": [
+      "eq:arithmetic-normalization",
+      "eq:budget",
+      "eq:shell-assumptions"
+    ],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 9,
+    "number": "Theorem 2.3",
+    "sha256": "f7d1e330ae1008fc7c5fd9a46c755f6b9011e6a03a7be920a8be9bb4b52211b7"
+  },
+  {
+    "env": "theorem",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/02_resolution_transfer.tex",
+    "start": 173,
+    "end": 179,
+    "labels": [
+      "thm:observable-history",
+      "eq:rec-error"
+    ],
+    "caption": "Observable signed record history",
+    "refs": [
+      "thm:shell",
+      "eq:window",
+      "eq:mesh",
+      "eq:history",
+      "subsec:observables",
+      "eq:history-limit",
+      "eq:master"
+    ],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 10,
+    "number": "Theorem 2.4",
+    "sha256": "cadb7163a9cbbe56dbf4eac178cb00f5b5c170dc6b5b7ed3ce7f301197e2a09f"
+  },
+  {
+    "env": "proposition",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/03_intrinsic_records.tex",
+    "start": 10,
+    "end": 16,
+    "labels": [
+      "s-prop:race",
+      "s-eq:cdf"
+    ],
+    "caption": "Maximum and record race",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 11,
+    "number": "Proposition 3.1",
+    "sha256": "3ce898c2632976b6258eae49772af0b92b6dce37dfd7aa8e2e21100bb197ba9c"
+  },
+  {
+    "env": "lemma",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/03_intrinsic_records.tex",
+    "start": 30,
+    "end": 40,
+    "labels": [
+      "s-lem:categorical",
+      "s-eq:cat-identity"
+    ],
+    "caption": "Categorical representation",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 12,
+    "number": "Lemma 3.2",
+    "sha256": "c52f6cefc674ec7a5b8e3b4ba425e2d133bf43657da7776eda1fe0d28e7cbb7d"
+  },
+  {
+    "env": "lemma",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/03_intrinsic_records.tex",
+    "start": 45,
+    "end": 53,
+    "labels": [
+      "s-lem:envelope",
+      "s-eq:envelope"
+    ],
+    "caption": "Uniform height envelope",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 12,
+    "number": "Lemma 3.3",
+    "sha256": "c8c9bd454e35318e5a1a38cbcd26dc9e329e5442fdf545246dfd2964b5e3b6ae"
+  },
+  {
+    "env": "proposition",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/03_intrinsic_records.tex",
+    "start": 77,
+    "end": 97,
+    "labels": [
+      "s-prop:persistence",
+      "s-eq:persistence",
+      "s-eq:persistence-bound",
+      "s-eq:leader-cov",
+      "s-eq:phase-persistence"
+    ],
+    "caption": "Persistence kernel",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 13,
+    "number": "Proposition 3.4",
+    "sha256": "567a95a03bb2564bf92f54347033516f4b78d9b9be16f71408e4ebe7c2420a47"
+  },
+  {
+    "env": "proposition",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/03_intrinsic_records.tex",
+    "start": 116,
+    "end": 125,
+    "labels": [
+      "s-prop:occupation",
+      "s-eq:occupation-var",
+      "s-eq:cross"
+    ],
+    "caption": "Occupation variance and count--occupation cross term",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 13,
+    "number": "Proposition 3.5",
+    "sha256": "f62ba55ab26ecb6484b7693476c8925fb122912ce5210f7730be2dbd4db31dda"
+  },
+  {
+    "env": "lemma",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/03_intrinsic_records.tex",
+    "start": 144,
+    "end": 150,
+    "labels": [
+      "s-lem:mixing"
+    ],
+    "caption": "Exponential forgetting and block moments",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 14,
+    "number": "Lemma 3.6",
+    "sha256": "81553389da0883da310887d25fd7a3ef43cbaefe678f57c20bde0899e847f45b"
+  },
+  {
+    "env": "theorem",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/03_intrinsic_records.tex",
+    "start": 159,
+    "end": 166,
+    "labels": [
+      "s-thm:target-fclt"
+    ],
+    "caption": "Joint signed record and occupation invariance principle",
+    "refs": [
+      "eq:Sigma"
+    ],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 14,
+    "number": "Theorem 3.7",
+    "sha256": "058748d3aa2fd65d0bff74fcf9537cbdfb2bfd6ed8de32f6c5123abc4eedf6af"
+  },
+  {
+    "env": "lemma",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/04_visible_maxima.tex",
+    "start": 2,
+    "end": 4,
+    "labels": [
+      "e-lem:field"
+    ],
+    "caption": "Weak field transfer while retaining the common coupling",
+    "refs": [
+      "eq:budget",
+      "eq:mesh",
+      "eq:crit-field",
+      "eq:PPP"
+    ],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 16,
+    "number": "Lemma 4.1",
+    "sha256": "04def33ae1fd4ea91fc6684ec96806daaa18525aca1e3c69c7fd4e58ca884ff4"
+  },
+  {
+    "env": "proposition",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/04_visible_maxima.tex",
+    "start": 28,
+    "end": 35,
+    "labels": [
+      "e-prop:announced"
+    ],
+    "caption": "Announced maximum and first-holder continuity",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 16,
+    "number": "Proposition 4.2",
+    "sha256": "222962cab00633d30bdf07151a07446785d1b7a5b97132ae25e6c6a27bd7bc56"
+  },
+  {
+    "env": "lemma",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/04_visible_maxima.tex",
+    "start": 45,
+    "end": 56,
+    "labels": [
+      "e-lem:delay",
+      "e-eq:M1-bound"
+    ],
+    "caption": "Delayed integer staircases",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 17,
+    "number": "Lemma 4.3",
+    "sha256": "83614c5971d0aca3b38be37b5af66ed601307fdfcb1f732cffa407f91e5a4efa"
+  },
+  {
+    "env": "lemma",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/04_visible_maxima.tex",
+    "start": 61,
+    "end": 70,
+    "labels": [
+      "e-lem:visible-sandwich",
+      "e-eq:sandwich",
+      "e-eq:hit-delay"
+    ],
+    "caption": "A deterministic bound for visible maxima",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 17,
+    "number": "Lemma 4.4",
+    "sha256": "f25ade9df3c7a43d39274312377128d1109c70971ecd20f3d65d246695cf452a"
+  },
+  {
+    "env": "theorem",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/04_visible_maxima.tex",
+    "start": 99,
+    "end": 106,
+    "labels": [
+      "e-thm:visible",
+      "e-eq:visible-limit"
+    ],
+    "caption": "Visible extremal process and the necessary topology",
+    "refs": [
+      "eq:budget",
+      "eq:mesh"
+    ],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 18,
+    "number": "Theorem 4.5",
+    "sha256": "1e8e89f9757e8f8c15feab045761a8b60667dcb8d6a3dec4a958fdec5ca7ff17"
+  },
+  {
+    "env": "theorem",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/04_visible_maxima.tex",
+    "start": 138,
+    "end": 150,
+    "labels": [
+      "e-thm:whole-window",
+      "e-eq:whole-M1"
+    ],
+    "caption": "Whole-window visible maximum approximation",
+    "refs": [
+      "eq:budget",
+      "eq:mesh"
+    ],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 19,
+    "number": "Theorem 4.7",
+    "sha256": "201cf320986ce7e769f1adcc42ea2925ab99594cdaf960dfbfee8ea107900014"
+  },
+  {
+    "env": "proposition",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/05_joint_endpoint.tex",
+    "start": 8,
+    "end": 15,
+    "labels": [
+      "e-prop:decouple",
+      "e-eq:decouple"
+    ],
+    "caption": "A quantitative target separation bound",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 20,
+    "number": "Proposition 5.1",
+    "sha256": "3ff43f3346e337952b262ff8fa18d2018c1fe1dbb614e9f9ea1d07bf325cf150"
+  },
+  {
+    "env": "theorem",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/05_joint_endpoint.tex",
+    "start": 31,
+    "end": 40,
+    "labels": [
+      "e-thm:joint",
+      "e-eq:moving-product"
+    ],
+    "caption": "Joint Brownian history and terminal Poisson field",
+    "refs": [
+      "eq:budget",
+      "eq:mesh",
+      "eq:master",
+      "eq:Sigma",
+      "eq:master"
+    ],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 21,
+    "number": "Theorem 5.2",
+    "sha256": "5d81dc019152364153f3b59527b775906aab673c4ad719fce878fb9621be703d"
+  },
+  {
+    "env": "corollary",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/05_joint_endpoint.tex",
+    "start": 49,
+    "end": 58,
+    "labels": [
+      "e-cor:conditional",
+      "e-eq:terminal-atom"
+    ],
+    "caption": "Conditioning on a terminal extreme",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 21,
+    "number": "Corollary 5.3",
+    "sha256": "85354dd8e0f022d59be332cc0d6b31ebd7e19959a01af6517879741cdc833e30"
+  },
+  {
+    "env": "theorem",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/06_occupation.tex",
+    "start": 13,
+    "end": 29,
+    "labels": [
+      "e-thm:physical",
+      "e-eq:physical-K"
+    ],
+    "caption": "Physical occupation limit",
+    "refs": [
+      "e-thm:joint",
+      "e-eq:physical-M"
+    ],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 22,
+    "number": "Theorem 6.1",
+    "sha256": "52ac1f524246f705e098c3e47c429843cf2388cbcd62b73cd8e7cc432e060851"
+  },
+  {
+    "env": "proposition",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/06_occupation.tex",
+    "start": 53,
+    "end": 64,
+    "labels": [
+      "e-prop:physical-phase",
+      "e-eq:K-average",
+      "e-eq:K-fourier"
+    ],
+    "caption": "The exact phase average and a genuine phase effect",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 23,
+    "number": "Proposition 6.2",
+    "sha256": "a545946f1954a50018bf2537018983017d2f0b4affb8b7a5b15893b1a97b20ca"
+  },
+  {
+    "env": "corollary",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/06_occupation.tex",
+    "start": 96,
+    "end": 105,
+    "labels": [
+      "e-cor:hits",
+      "e-eq:hits"
+    ],
+    "caption": "Joint critical thresholds",
+    "refs": [
+      "e-thm:joint"
+    ],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 24,
+    "number": "Corollary 6.3",
+    "sha256": "aecc513af879e558bb5a1530a26407cd98d2cc1e40c3c6e43fa6edf0f71f461f"
+  },
+  {
+    "env": "corollary",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/06_occupation.tex",
+    "start": 128,
+    "end": 139,
+    "labels": [
+      "cor:weighted-occupation",
+      "eq:weighted-occupation-limit"
+    ],
+    "caption": "Fixed-weight occupation fluctuations",
+    "refs": [
+      "thm:observable-history",
+      "e-thm:joint"
+    ],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 24,
+    "number": "Corollary 6.4",
+    "sha256": "6746484c89d0afab7c53315b2515408f2790ab69b62647776774712c7f5afcd5"
+  },
+  {
+    "env": "proposition",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/07_poisson_geometry.tex",
+    "start": 13,
+    "end": 24,
+    "labels": [
+      "prop:planarization",
+      "eq:planar-map"
+    ],
+    "caption": "Exact planarization",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 25,
+    "number": "Proposition 7.1",
+    "sha256": "061a798f00e86c2761bcaea4a4875970289a27d6c5dbed4f6b046c0e753c296e"
+  },
+  {
+    "env": "theorem",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/07_poisson_geometry.tex",
+    "start": 70,
+    "end": 84,
+    "labels": [
+      "thm:scale-semigroup",
+      "eq:scale-kernel",
+      "eq:scale-generator"
+    ],
+    "caption": "The scale semigroup",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 26,
+    "number": "Theorem 7.2",
+    "sha256": "0187ee42a717e64fd076427edbabd5d94daaacafb1154c15ddfe7f76e9dcb190"
+  },
+  {
+    "env": "theorem",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/07_poisson_geometry.tex",
+    "start": 105,
+    "end": 113,
+    "labels": [
+      "thm:arithmetic-scale"
+    ],
+    "caption": "Arithmetic scale paths",
+    "refs": [
+      "thm:shell",
+      "eq:window",
+      "eq:mesh",
+      "eq:planar-map"
+    ],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 27,
+    "number": "Theorem 7.3",
+    "sha256": "255ad0d8cb5ae866778e04aef2e06876f1e80e94a4533dd27a4058e4d6e6b84f"
+  },
+  {
+    "env": "theorem",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/07_poisson_geometry.tex",
+    "start": 138,
+    "end": 145,
+    "labels": [
+      "thm:tensor",
+      "eq:tensor-cov"
+    ],
+    "caption": "The rectangle Gaussian field",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 28,
+    "number": "Theorem 7.4",
+    "sha256": "6a76a5562d6d7a5426136c43485b7ca76ebf686f60be55fcdba1aeaa3e9c8622"
+  },
+  {
+    "env": "theorem",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/07_poisson_geometry.tex",
+    "start": 162,
+    "end": 191,
+    "labels": [
+      "thm:legacy",
+      "eq:explicit-level-centering",
+      "eq:explicit-survivor-centering",
+      "eq:threshold-white"
+    ],
+    "caption": "Spatial and threshold Gaussian limits",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 29,
+    "number": "Theorem 7.5",
+    "sha256": "ad0a1d75318a5e88f3e71f410e15bf662fb0368af91a5d74ec28fbb1726ce5c5"
+  },
+  {
+    "env": "theorem",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/07_poisson_geometry.tex",
+    "start": 197,
+    "end": 215,
+    "labels": [
+      "thm:start-white",
+      "eq:white-one-factor-budget",
+      "eq:start-white-limit"
+    ],
+    "caption": "Spatial run-start white noise",
+    "refs": [
+      "eq:sobolev-norm"
+    ],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 30,
+    "number": "Theorem 7.6",
+    "sha256": "d13b418ed173a29bc66c0279e2ce753a11eb71f31d88748312861b36771031f8"
+  },
+  {
+    "env": "theorem",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/07_poisson_geometry.tex",
+    "start": 283,
+    "end": 291,
+    "labels": [
+      "thm:finite-signed-white",
+      "eq:finite-signed-white"
+    ],
+    "caption": "Finite signed exact-level white noise",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 31,
+    "number": "Theorem 7.7",
+    "sha256": "b913d19f0150e1f4db7a1deb7172838975d7221d2079b20c4cb7cc74c67c57e8"
+  },
+  {
+    "env": "theorem",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/07_poisson_geometry.tex",
+    "start": 314,
+    "end": 326,
+    "labels": [
+      "thm:signed-spectrum",
+      "eq:signed-spectrum"
+    ],
+    "caption": "The complete signed spectrum",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 32,
+    "number": "Theorem 7.8",
+    "sha256": "5f4545ec9fcc535678a9d4da89940adbf9b2275a4fadfa1caf98ff37662e4680"
+  },
+  {
+    "env": "corollary",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/07_poisson_geometry.tex",
+    "start": 331,
+    "end": 340,
+    "labels": [
+      "cor:signed-thresholds"
+    ],
+    "caption": "Integer threshold sequences",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 32,
+    "number": "Corollary 7.9",
+    "sha256": "4f17de34c374abe344f045c0cc09907795a0dfe55272f20e6f604366aafe08f4"
+  },
+  {
+    "env": "theorem",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/07_poisson_geometry.tex",
+    "start": 358,
+    "end": 376,
+    "labels": [
+      "thm:onefactor-ou",
+      "eq:signed-lowblock"
+    ],
+    "caption": "Spatial threshold paths at one-factor cost",
+    "refs": [
+      "thm:signed-spectrum"
+    ],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 33,
+    "number": "Theorem 7.10",
+    "sha256": "d3c10ae8f4ebe31aefdb0cf175dd634ee49abc812902a3dfc4272dde7f40dd27"
+  },
+  {
+    "env": "theorem",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/07_poisson_geometry.tex",
+    "start": 395,
+    "end": 413,
+    "labels": [
+      "thm:onefactor-compressions",
+      "eq:hierarchy-critical-target",
+      "eq:compression-matrix"
+    ],
+    "caption": "Joint compression and the critical field",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 33,
+    "number": "Theorem 7.11",
+    "sha256": "766f6b8b53bf37d7ceef53e2762a406845a82aa3db5362847a13c39cbe437a16"
+  },
+  {
+    "env": "corollary",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/07_poisson_geometry.tex",
+    "start": 429,
+    "end": 439,
+    "labels": [
+      "cor:spatial-threeblocks"
+    ],
+    "caption": "Three independent limiting blocks",
+    "refs": [
+      "thm:signed-spectrum",
+      "thm:onefactor-ou",
+      "thm:onefactor-compressions",
+      "eq:signed-lowblock",
+      "eq:compression-matrix"
+    ],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 34,
+    "number": "Corollary 7.12",
+    "sha256": "68fe6d3209d79e335e8d22bff42357be65e0bf64669b26fc2fe495221d1389ef"
+  },
+  {
+    "env": "theorem",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/07_poisson_geometry.tex",
+    "start": 461,
+    "end": 468,
+    "labels": [
+      "thm:onefactor-rectangles"
+    ],
+    "caption": "Rectangle fields at one-factor cost",
+    "refs": [
+      "eq:onefactor-rectangle-depth",
+      "thm:tensor"
+    ],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 35,
+    "number": "Theorem 7.13",
+    "sha256": "4871ab99fb8773c8bbbf97c7f6fec60bc329ce69fec1e5e7d2446438019590f7"
+  },
+  {
+    "env": "theorem",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/08_general_target.tex",
+    "start": 12,
+    "end": 39,
+    "labels": [
+      "thm:general-colours",
+      "eq:general-cov",
+      "eq:general-persistence",
+      "eq:general-physical"
+    ],
+    "caption": "Finite-colour record and occupation limit",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 37,
+    "number": "Theorem 8.1",
+    "sha256": "0ca2ebb3b9765fa2778c2c73e58f8a4d369c655d109f4124307bf1b7b2db36c3"
+  },
+  {
+    "env": "proposition",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/09_scope.tex",
+    "start": 13,
+    "end": 20,
+    "labels": [
+      "prop:hidden-parity",
+      "eq:hidden-parity"
+    ],
+    "caption": "A parity invisible to cell counts and second moments",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 39,
+    "number": "Proposition 9.1",
+    "sha256": "2fcc832615e08a7e1f855ccabde85fd9f8a3e6c3c6a68a2a24f8edd65325bcd5"
+  },
+  {
+    "env": "proposition",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/09_scope.tex",
+    "start": 33,
+    "end": 39,
+    "labels": [
+      "prop:fibre-completion",
+      "eq:fibre-completion"
+    ],
+    "caption": "Exact within-cell completion",
+    "refs": [
+      "thm:microscopic"
+    ],
+    "pdf": "lattice_poisson_flows_v2_1_en.pdf",
+    "page": 39,
+    "number": "Proposition 9.2",
+    "sha256": "36f503fea676625501581573856a48f4b126d36aca2b7227ce987439c55f1dac"
+  },
+  {
+    "env": "lemma",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/A_arithmetic_interface.tex",
+    "start": 74,
+    "end": 80,
+    "labels": [
+      "lem:category-factor"
+    ],
+    "caption": "The directional factor in category coordinates",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_technical_companion_en.pdf",
+    "page": 4,
+    "number": "Lemma A.1",
+    "sha256": "7f976e3fbc44e27cdcfa838c0ee7548c6b673751e65f34480b625759ef5612dd"
+  },
+  {
+    "env": "proposition",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/A_arithmetic_interface.tex",
+    "start": 85,
+    "end": 96,
+    "labels": [
+      "s-prop:finite",
+      "s-eq:ledger"
+    ],
+    "caption": "Signed finite partition comparison",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_technical_companion_en.pdf",
+    "page": 4,
+    "number": "Proposition A.2",
+    "sha256": "045261c10f2a34629c1f9159dedbd9d103a3b7fa33ff66c9cd5d4bdceba487e9"
+  },
+  {
+    "env": "lemma",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/B_record_transfer.tex",
+    "start": 19,
+    "end": 21,
+    "labels": [
+      "s-lem:ambiguity"
+    ],
+    "caption": "Signed shell-order ambiguity",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_technical_companion_en.pdf",
+    "page": 6,
+    "number": "Lemma B.1",
+    "sha256": "42de5c71dcd1493436e4b2c8f3acaa92ee533fa037022bde624b06dddf9ce7f6"
+  },
+  {
+    "env": "lemma",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/B_record_transfer.tex",
+    "start": 26,
+    "end": 33,
+    "labels": [
+      "s-lem:initial-ties",
+      "s-eq:occupation-error"
+    ],
+    "caption": "Initial ties and occupation error",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_technical_companion_en.pdf",
+    "page": 7,
+    "number": "Lemma B.2",
+    "sha256": "30914a0d15811e95942228cd458f27fac9d7f5413a08dda57de2644289e2dc27"
+  },
+  {
+    "env": "theorem",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/B_record_transfer.tex",
+    "start": 38,
+    "end": 56,
+    "labels": [
+      "s-thm:arithmetic",
+      "s-eq:arithmetic-fclt"
+    ],
+    "caption": "Arithmetic signed records and leadership times",
+    "refs": [
+      "thm:shell"
+    ],
+    "pdf": "lattice_poisson_flows_v2_1_technical_companion_en.pdf",
+    "page": 7,
+    "number": "Theorem B.3",
+    "sha256": "90e1aa00dd156ba9a608c8f280b884445493d87963458bd6d56344e6c3936af4"
+  },
+  {
+    "env": "lemma",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/B_record_transfer.tex",
+    "start": 76,
+    "end": 91,
+    "labels": [
+      "s-lem:observed",
+      "s-eq:obs-integral"
+    ],
+    "caption": "Signed pending-episode and occupation bounds",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_technical_companion_en.pdf",
+    "page": 8,
+    "number": "Lemma B.4",
+    "sha256": "9d0286260633dac55d1437ea7eddf8119b1fa72ba4568cdf2a0c8c076e5469aa"
+  },
+  {
+    "env": "corollary",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/B_record_transfer.tex",
+    "start": 96,
+    "end": 98,
+    "labels": [
+      "s-cor:observed"
+    ],
+    "caption": "Joint law for observables of the finite word",
+    "refs": [
+      "s-thm:arithmetic",
+      "s-eq:arithmetic-fclt"
+    ],
+    "pdf": "lattice_poisson_flows_v2_1_technical_companion_en.pdf",
+    "page": 8,
+    "number": "Corollary B.5",
+    "sha256": "8299f5ce6258a704b6996f073b6f9b12f6fa215409a04e7f09a3e771f4ff31ed"
+  },
+  {
+    "env": "proposition",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/C_functional_fields.tex",
+    "start": 39,
+    "end": 47,
+    "labels": [
+      "prop:exact-level-white"
+    ],
+    "caption": "Exact-level white noise",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_technical_companion_en.pdf",
+    "page": 10,
+    "number": "Proposition C.1",
+    "sha256": "09967c5adb69e6924cabeb263111a0911e84f568074d4bdf6bd8667288f09de6"
+  },
+  {
+    "env": "lemma",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/D_scale_stability.tex",
+    "start": 7,
+    "end": 9,
+    "labels": [
+      "lem:grouped-stability"
+    ],
+    "caption": "Stability with event groups",
+    "refs": [
+      "thm:arithmetic-scale"
+    ],
+    "pdf": "lattice_poisson_flows_v2_1_technical_companion_en.pdf",
+    "page": 14,
+    "number": "Lemma D.1",
+    "sha256": "425f45860eeb364a348d56c875299e10ad365521b520a26233cf78431e8bd178"
+  },
+  {
+    "env": "lemma",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/E_one_factor_white_noise.tex",
+    "start": 28,
+    "end": 37,
+    "labels": [
+      "lem:white-deletion",
+      "eq:white-change-cost"
+    ],
+    "caption": "Deletion, filling, and conditioning",
+    "refs": [
+      "eq:white-filled-coordinates"
+    ],
+    "pdf": "lattice_poisson_flows_v2_1_technical_companion_en.pdf",
+    "page": 18,
+    "number": "Lemma E.1",
+    "sha256": "a2ac7164ad241a4efe3a2bbbc6e21a85e07258022049107cd9ad850018cfefd6"
+  },
+  {
+    "env": "lemma",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/E_one_factor_white_noise.tex",
+    "start": 62,
+    "end": 74,
+    "labels": [
+      "lem:white-quadratic",
+      "eq:white-quadratic",
+      "eq:white-cov-small"
+    ],
+    "caption": "Bounded-coefficient quadratic control",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_technical_companion_en.pdf",
+    "page": 19,
+    "number": "Lemma E.2",
+    "sha256": "f1ad655416ac9554c0d668635525cecfa3d9d8faa5af17a21590513666f894e9"
+  },
+  {
+    "env": "lemma",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/E_one_factor_white_noise.tex",
+    "start": 114,
+    "end": 122,
+    "labels": [
+      "lem:white-cells",
+      "eq:white-cell-limit"
+    ],
+    "caption": "Independent Gaussian masses on fixed cells",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_technical_companion_en.pdf",
+    "page": 20,
+    "number": "Lemma E.3",
+    "sha256": "e55d5efde77579eb7449607e4a91102e784b4a1a57d4c4ad85fc5af36ec2bef3"
+  },
+  {
+    "env": "lemma",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/G_direct_signed_reconstruction.tex",
+    "start": 41,
+    "end": 55,
+    "labels": [
+      "f-lem:fullfill",
+      "f-eq:chi",
+      "f-eq:r",
+      "f-eq:rates"
+    ],
+    "caption": "Full coupling and uniform arithmetic remainder",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_technical_companion_en.pdf",
+    "page": 27,
+    "number": "Lemma G.1",
+    "sha256": "5878c57507b3ee1591db2d22c109ecaee6366e298fbb9cf80a614b6b56eeb54f"
+  },
+  {
+    "env": "lemma",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/G_direct_signed_reconstruction.tex",
+    "start": 98,
+    "end": 107,
+    "labels": [
+      "f-lem:cells",
+      "f-eq:cellTV"
+    ],
+    "caption": "All levels on a fixed spatial partition",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_technical_companion_en.pdf",
+    "page": 28,
+    "number": "Lemma G.2",
+    "sha256": "bf3fb9941cfe7fe450cf019da1ef57da219ee2ebaf6f120d5f81b7723c1645bf"
+  },
+  {
+    "env": "proposition",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/G_direct_signed_reconstruction.tex",
+    "start": 134,
+    "end": 156,
+    "labels": [
+      "f-prop:quadratic",
+      "f-eq:master",
+      "f-eq:unmarked",
+      "f-eq:bilinear"
+    ],
+    "caption": "Marked quadratic bound",
+    "refs": [
+      "eq:white-one-factor-budget"
+    ],
+    "pdf": "lattice_poisson_flows_v2_1_technical_companion_en.pdf",
+    "page": 28,
+    "number": "Proposition G.3",
+    "sha256": "bbac3c1be8e42b56d377299bfa1fe554fb73319fa568bc88d9d681577f4621a5"
+  },
+  {
+    "env": "lemma",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/G_direct_signed_reconstruction.tex",
+    "start": 353,
+    "end": 361,
+    "labels": [
+      "f-lem:bridge",
+      "f-eq:bridge"
+    ],
+    "caption": "A Hilbert-valued empirical-bridge bound",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_technical_companion_en.pdf",
+    "page": 32,
+    "number": "Lemma G.4",
+    "sha256": "8353cc5e9bd5640ecef63e326f644fbf90e7acffc4b7285d48261c998b9cd844"
+  },
+  {
+    "env": "proposition",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/G_direct_signed_reconstruction.tex",
+    "start": 368,
+    "end": 375,
+    "labels": [
+      "f-prop:path-remainder",
+      "f-eq:path-remainder"
+    ],
+    "caption": "Uniform-in-time spatial reconstruction",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_technical_companion_en.pdf",
+    "page": 32,
+    "number": "Proposition G.5",
+    "sha256": "c2306438ee35881b528db55156be6d3800b8dc0ca36c161dc659861108b1e86a"
+  },
+  {
+    "env": "proposition",
+    "source": "lattice_poisson_flows_v2_1_sources/sections/G_direct_signed_reconstruction.tex",
+    "start": 444,
+    "end": 452,
+    "labels": [
+      "f-prop:compression-remainder",
+      "f-eq:compression-remainder"
+    ],
+    "caption": "Spatial reconstruction for compression",
+    "refs": [],
+    "pdf": "lattice_poisson_flows_v2_1_technical_companion_en.pdf",
+    "page": 34,
+    "number": "Proposition G.6",
+    "sha256": "d043abacf36ecd95eec4350c826b670461f6739cdc2331ec5d070f65bfbd2c82"
+  }
+]

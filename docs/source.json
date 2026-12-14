@@ -1,0 +1,32 @@
+{
+  "id": 22876520,
+  "title": "Records, scale flows, and Gaussian limits from lattice Poisson fields",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.22876520",
+  "conceptdoi": "10.5281/zenodo.22286836",
+  "publication_date": "2026-09-21",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "lattice_poisson_flows_v2_1_technical_companion_en.pdf",
+      "url": "https://zenodo.org/api/records/22876520/files/lattice_poisson_flows_v2_1_technical_companion_en.pdf/content",
+      "size": 640064,
+      "checksum": "md5:2098f3e70df02c7438ebcc4b56425795",
+      "sha256": "d5488bd899db27070b90a28eb4fa41029df5f380a1c46a34c6424b0dc3a90a3b"
+    },
+    {
+      "filename": "lattice_poisson_flows_v2_1_en.pdf",
+      "url": "https://zenodo.org/api/records/22876520/files/lattice_poisson_flows_v2_1_en.pdf/content",
+      "size": 711045,
+      "checksum": "md5:69b384d0e07dae9c7f29067029e6a773",
+      "sha256": "50d9d7b9a33ab7b90d03c42fafc6375016ee1e1a743a986bee71ac92f9ff1636"
+    },
+    {
+      "filename": "lattice_poisson_flows_v2_1_sources.zip",
+      "url": "https://zenodo.org/api/records/22876520/files/lattice_poisson_flows_v2_1_sources.zip/content",
+      "size": 116365,
+      "checksum": "md5:c69d988a571a4eae0124374bf58fcba4",
+      "sha256": "b3c2dcead1586c24943c6bbb82b04cc724954313b294ce445135f4e47f97c7ac"
+    }
+  ]
+}
