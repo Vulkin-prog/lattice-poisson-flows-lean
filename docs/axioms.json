@@ -1,0 +1,92 @@
+{
+  "LatticeFlows.announced": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "LatticeFlows.lean",
+    "kind": "def"
+  },
+  "LatticeFlows.crossing": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "LatticeFlows.lean",
+    "kind": "theorem"
+  },
+  "LatticeFlows.delay_optimal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "LatticeFlows.lean",
+    "kind": "theorem"
+  },
+  "LatticeFlows.first_hit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "LatticeFlows.lean",
+    "kind": "theorem"
+  },
+  "LatticeFlows.sandwich": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "LatticeFlows.lean",
+    "kind": "theorem"
+  },
+  "LatticeFlows.sharper_sandwich": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "LatticeFlows.lean",
+    "kind": "theorem"
+  },
+  "LatticeFlows.visible": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "LatticeFlows.lean",
+    "kind": "def"
+  },
+  "LatticeFlows.visible_delay": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "LatticeFlows.lean",
+    "kind": "theorem"
+  },
+  "LatticeFlows.visible_le_announced": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "LatticeFlows.lean",
+    "kind": "theorem"
+  },
+  "LatticeFlows.visible_le_prefix": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "LatticeFlows.lean",
+    "kind": "theorem"
+  }
+}

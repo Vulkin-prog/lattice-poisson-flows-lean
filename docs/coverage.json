@@ -1,0 +1,17 @@
+{
+  "paper": 22876520,
+  "entry": "Lemma 4.4",
+  "tex": "lattice_poisson_flows_v2_1_sources/sections/04_visible_maxima.tex",
+  "start": 61,
+  "end": 70,
+  "statement_sha256": "f25ade9df3c7a43d39274312377128d1109c70971ecd20f3d65d246695cf452a",
+  "status": "strengthened",
+  "declarations": [
+    "LatticeFlows.visible_delay",
+    "LatticeFlows.sandwich",
+    "LatticeFlows.sharper_sandwich",
+    "LatticeFlows.delay_optimal",
+    "LatticeFlows.crossing",
+    "LatticeFlows.first_hit"
+  ]
+}
